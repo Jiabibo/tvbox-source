@@ -108,6 +108,12 @@ def examine(entry: dict) -> dict:
         out["err"] = "配置里没有 sites"
         return out
 
+    # jar(csp) 型片源要靠配置里的 spider 引擎才能跑；没有 spider 的话这些源点开就是解析失败
+    jar_like = sum(1 for s in sites if str(s.get("api", "")).startswith(("csp_", "lib")))
+    if jar_like and not str(obj.get("spider") or "").strip():
+        out["err"] = f"配置无 spider 引擎，{jar_like} 个 jar 型片源不可用"
+        return out
+
     # type 1/2 = 直连 cms 接口（解析链最短，失败率最低）
     apis = [s.get("api") for s in sites if s.get("type") in (1, 2) and str(s.get("api", "")).startswith("http")]
     out["cms"] = len(apis)
@@ -166,12 +172,12 @@ def main() -> int:
         unique.append(r)
     picked = unique[:MAX_HOUSES]
 
-    # 写 multi.json —— 顺序即电视上的显示顺序
+    # 写 multi.json —— 必须是 {"urls":[...]} 对象格式，TVBox java 只认这种；裸数组会"配置解析失败"
     multi = [{"name": f'{i+1:02d}.{r["name"]}', "url": r["url"]} for i, r in enumerate(picked)]
     if not dry:
         if len(multi) >= 3:
             with open(MULTI, "w", encoding="utf-8") as f:
-                json.dump(multi, f, ensure_ascii=False, indent=1)
+                json.dump({"urls": multi}, f, ensure_ascii=False, indent=1)
             print(f"已写入 multi.json（{len(multi)} 个仓）")
         else:
             print(f"健康仓只有 {len(multi)} 个，低于安全线，保留上一次的 multi.json")
