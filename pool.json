@@ -1,0 +1,22 @@
+[
+ {"name": "牛虎单仓", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json"},
+ {"name": "极简单仓", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/tvbox443.json"},
+ {"name": "哈基米", "url": "https://17264.kstore.space/哈基米.png"},
+ {"name": "月光", "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/max.json"},
+ {"name": "影视仓全量", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/tvbox/video-full.json"},
+ {"name": "ttkx", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/ttkx.json"},
+ {"name": "CandyMu", "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json"},
+ {"name": "高天流云", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/gao_js.json"},
+ {"name": "EasyTV", "url": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/easytv.jpg"},
+ {"name": "游魂余生", "url": "https://www.iyouhun.com/tv/ys"},
+ {"name": "游魂动漫城", "url": "https://www.iyouhun.com/tv/dmc"},
+ {"name": "游魂高天流云", "url": "https://www.iyouhun.com/tv/gtly"},
+ {"name": "刺桐", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/citong.json"},
+ {"name": "tmoom", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/tmoom_xh.json"},
+ {"name": "老刘备", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/laoliubei.json"},
+ {"name": "Clun", "url": "https://clun.top/box.json"},
+ {"name": "宝盒", "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json"},
+ {"name": "noimank", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/noimank.json"},
+ {"name": "影视仓精选", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/tvbox/video-recommended.json"},
+ {"name": "饭太硬", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/fantaiying.json"}
+]
