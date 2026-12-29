@@ -1,14 +1,50 @@
 [
- {"name": "01.游魂高天流云", "url": "https://www.iyouhun.com/tv/gtly"},
- {"name": "02.刺桐", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/citong.json"},
- {"name": "03.哈基米", "url": "https://17264.kstore.space/哈基米.png"},
- {"name": "04.EasyTV", "url": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/easytv.jpg"},
- {"name": "05.影视仓全量", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/tvbox/video-full.json"},
- {"name": "06.月光", "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/max.json"},
- {"name": "07.宝盒", "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json"},
- {"name": "08.CandyMu", "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json"},
- {"name": "09.牛虎单仓", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json"},
- {"name": "10.饭太硬", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/fantaiying.json"},
- {"name": "11.ttkx", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/ttkx.json"},
- {"name": "12.tmoom", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/tmoom_xh.json"}
+ {
+  "name": "01.牛虎单仓",
+  "url": "https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json"
+ },
+ {
+  "name": "02.高天流云",
+  "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/gao_js.json"
+ },
+ {
+  "name": "03.哈基米",
+  "url": "https://17264.kstore.space/哈基米.png"
+ },
+ {
+  "name": "04.刺桐",
+  "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/citong.json"
+ },
+ {
+  "name": "05.影视仓全量",
+  "url": "https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/tvbox/video-full.json"
+ },
+ {
+  "name": "06.Clun",
+  "url": "https://clun.top/box.json"
+ },
+ {
+  "name": "07.老刘备",
+  "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/laoliubei.json"
+ },
+ {
+  "name": "08.ttkx",
+  "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/ttkx.json"
+ },
+ {
+  "name": "09.EasyTV",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/easytv.jpg"
+ },
+ {
+  "name": "10.月光",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/max.json"
+ },
+ {
+  "name": "11.宝盒",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json"
+ },
+ {
+  "name": "12.CandyMu",
+  "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json"
+ }
 ]
