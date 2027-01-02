@@ -5,16 +5,16 @@
    "url": "https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json"
   },
   {
-   "name": "02.高天流云",
+   "name": "02.刺桐",
+   "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/citong.json"
+  },
+  {
+   "name": "03.高天流云",
    "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/gao_js.json"
   },
   {
-   "name": "03.哈基米",
+   "name": "04.哈基米",
    "url": "https://17264.kstore.space/哈基米.png"
-  },
-  {
-   "name": "04.刺桐",
-   "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/citong.json"
   },
   {
    "name": "05.Clun",
